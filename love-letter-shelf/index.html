@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Shelf Full of Love Letters</title>
+
+<!--
+  PROJECT STRUCTURE
+  ===================
+  index.html            → this file (structure only)
+  css/style.css          → all visual styling
+  js/letters-data.js     → EDIT THIS to personalize the title, subtitle,
+                            sign-off, and the letters themselves
+  js/app.js               → the logic that builds the shelf and runs the
+                            open/close animation (shouldn't need editing)
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Caveat:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="motes" id="motes"></div>
+
+<main class="hero">
+  <div class="eyebrow">Open whenever you need one</div>
+  <h1 id="title">A shelf full of <em>love letters</em></h1>
+  <p class="subtitle" id="subtitle">Six little envelopes, six little reasons. Pull one down whenever you need it.</p>
+</main>
+
+<section class="shelf-wrap">
+  <div class="shelf-row" id="shelfRow"></div>
+  <div class="plank"></div>
+  <div class="shelf-shadow"></div>
+  <p class="hint">tap an envelope to open it</p>
+</section>
+
+<footer>made with love, one envelope at a time</footer>
+
+<div class="overlay" id="overlay">
+  <div class="stage">
+    <div class="big-envelope" id="bigEnvelope">
+      <div class="big-seal">♥</div>
+      <div class="letter" id="letter">
+        <p class="letter-tag" id="letterTag"></p>
+        <p class="letter-body" id="letterBody"></p>
+        <p class="letter-signoff" id="letterSignoff"></p>
+      </div>
+    </div>
+    <div class="envelope-tag" id="envelopeTag"></div>
+    <button class="close-btn" id="closeBtn" aria-label="Close letter">✕</button>
+  </div>
+</div>
+
+<script src="js/letters-data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
